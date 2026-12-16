@@ -1,6 +1,6 @@
 # Still Covered
 
-Lab Final, Mobile Application Development, Section 250
+Lab Final, Mobile Application Development
 
 Student: Fares Salem Basaleh
 
