@@ -138,6 +138,8 @@ Taken from the release build on an Android emulator (Pixel 3 XL, API 34).
 
 ## Reflection
 
-**What was the hardest part?** Keeping the list, detail and form in agreement while the data lives on a server. The list screen needs a `FutureBuilder` for loading and errors, but a `FutureBuilder` only knows about the request it was given. It does not know about later edits or deletions. The solution was to let the `FutureBuilder` follow only the load request, and to read the items from one `ChangeNotifier` that every screen listens to. Dates also needed care. Adding one month to 31 January must give the last day of February, not a day in March.
+**What was the hardest part?** The hardest part was keeping the list, detail and form screens the same after every change. The list uses a `FutureBuilder` to show loading and errors, but a `FutureBuilder` only knows about the request it was given, so it does not see later edits or deletions. I solved this by using it only for the loading request and keeping the items in one `ChangeNotifier` that all the screens read.
 
-**What could be improved?** The app could send a notification before a warranty ends, store a photo of the receipt, and keep a local copy of the list so it can be read without a connection. The server would need user accounts before it could be used outside a trusted network.
+Dates were also harder than I expected. One month after 31 January has to be the last day of February, and the time left was wrong by one month until it was counted with real calendar months instead of an average month length.
+
+**What would I improve?** I would add a notification before a warranty ends and a photo of the receipt. I would also save a copy of the list on the phone, so it can be opened when the server is off. The server has no login now, so it would need user accounts before other people could use it.
