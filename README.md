@@ -1,5 +1,7 @@
 # Still Covered
 
+Student: Fares Salem Basaleh
+
 ## App Description
 
 Still Covered keeps the warranties of the things you own in one place. The user saves a product with its purchase date and warranty length, and the app shows the last day of cover and how much time is left. Warranties can be added, viewed, edited and deleted.
